@@ -88,7 +88,7 @@ export const portfolioData = {
       id: 1,
       role: "Independent Full Stack Java Trainer",
       organization: "Freelance / Self-Initiated",
-      period: "Mar 2026 – Present",
+      period: "2026 – Present",
       isCurrent: true,
       isFreelance: true,
       location: "Pan-India / Remote & On-Campus",
@@ -106,7 +106,7 @@ export const portfolioData = {
       id: 2,
       role: "Software Technical Trainer",
       organization: "Test Yantra Software Solutions",
-      period: "Dec 2025 – Mar 2026",
+      period: "2025 – 2026",
       isCurrent: false,
       isFreelance: false,
       location: "Bengaluru, India",
@@ -120,37 +120,7 @@ export const portfolioData = {
       ],
       institutionsCovered: "LPU • Saveetha University"
     },
-    {
-      id: 3,
-      role: "Full Stack Development Intern",
-      organization: "Skill Dzire",
-      period: "Dec 2024 – Apr 2025",
-      isCurrent: false,
-      isFreelance: false,
-      location: "Remote / Hybrid",
-      badge: "Internship",
-      summary: "Contributed to front-end and back-end web development workflows.",
-      highlights: [
-        "Developed responsive web interfaces utilizing HTML5, CSS3, and modern JavaScript.",
-        "Assisted in Java backend tasks, REST API development, and hands-on integration with Spring Boot and React.js components."
-      ]
-    },
-    {
-      id: 4,
-      role: "Web Development Intern",
-      organization: "Technohacks Edutech",
-      period: "Jan 2024 – Mar 2024",
-      isCurrent: false,
-      isFreelance: false,
-      location: "Remote",
-      badge: "Internship",
-      summary: "Built responsive client web pages and cross-browser interface components.",
-      highlights: [
-        "Created mobile-friendly web pages with clean semantic markup and modern CSS styling.",
-        "Ensured responsive cross-device consistency and optimized frontend rendering performance."
-      ]
-    }
-  ],
+
 
   projects: [
     {
