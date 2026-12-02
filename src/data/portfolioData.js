@@ -1,3 +1,4 @@
+
 export const portfolioData = {
   personal: {
     name: "Githendra Nath Reddy Mule",
@@ -119,8 +120,8 @@ export const portfolioData = {
         "Mentored students from initial design through REST API development, database modeling, and final capstone presentations."
       ],
       institutionsCovered: "LPU • Saveetha University"
-    },
-
+    }
+  ],
 
   projects: [
     {
