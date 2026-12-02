@@ -240,7 +240,6 @@ export const portfolioData = {
     degree: "B.Tech in Computer Science and Engineering",
     institution: "Chaitanya Bharathi Institute of Technology (CBIT)",
     location: "Proddatur, Andhra Pradesh",
-    period: "2021 – 2025",
     highlights: ["Strong foundation in Data Structures & Algorithms", "Database Management Systems", "Object-Oriented Software Design"]
   },
 
